@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I’m Sorry</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    background: white;
+    width: 90%;
+    max-width: 520px;
+    padding: 35px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.25);
+    animation: fadeUp 1.5s ease;
+}
+
+/* CAT */
+.cat {
+    font-size: 80px;
+    animation: catBounce 2s infinite;
+}
+
+/* TEXT */
+h1 {
+    color: #e74c3c;
+    margin: 10px 0;
+    font-size: 36px;
+}
+
+p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.7;
+}
+
+button {
+    margin-top: 20px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff7675;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d63031;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+    margin-top: 20px;
+    font-size: 17px;
+    color: #2d3436;
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #777;
+}
+
+/* ANIMATIONS */
+@keyframes catBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="cat">🐱</div>
+
+    <h1>I’m Sorry 😞</h1>
+
+    <p>
+        Even this little cat knows I messed up.<br>
+        Hurting you was never my intention.<br><br>
+        You mean a lot to me, and I truly hope you forgive me.
+    </p>
+
+    <button onclick="show()">Tap me 🤍</button>
+
+    <div class="hidden" id="msg">
+        *Cat says:* Please forgive them 🐾<br>
+        They really care about you.
+    </div>
+
+    <footer>
+        From the heart 💙
+    </footer>
+
+</div>
+
+<script>
+function show() {
+    document.getElementById("msg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
